@@ -1,0 +1,13 @@
+games = []
+game = input('Enter the game (0 - stop entering): ')
+game = game.lower()
+while game != '0':
+    if game in games:
+        print('This game is already recorded')
+    else:
+        games.append(game)
+    game = input('Enter the game (0 - stop entering): ')
+    game = game.lower()
+games.sort()
+print('List of games: ', games)
+        
